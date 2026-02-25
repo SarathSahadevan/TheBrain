@@ -1,0 +1,59 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.venv
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and temp
+*.log
+*.tmp
+*.swp
+
+# Local secrets / environment
+.env
+.env.*
+
+# Model artifacts (large binaries)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+
+# Hugging Face / datasets cache
+data/
+datasets/
+cache/
+.huggingface/
+
+# Project-specific generated outputs
+brain_factory/models/*
+!brain_factory/models/.gitkeep
+
+brain_factory/train/datasets/raw/*
+!brain_factory/train/datasets/.gitkeep
+
+# Optional training outputs if created
+brain_factory/train/output/
+brain_factory/inference/output/
